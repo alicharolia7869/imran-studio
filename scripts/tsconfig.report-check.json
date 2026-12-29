@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "outDir": "../.report-check-out",
+    "rootDir": "..",
+    "baseUrl": "..",
+    "paths": { "@/*": ["src/*"] },
+    "types": ["node"]
+  },
+  "include": ["report-check.ts", "../src/lib/report-analytics.ts", "../src/lib/report-export.ts", "../src/data/mockData.ts", "../src/types/index.ts", "../src/types/*.ts"]
+}

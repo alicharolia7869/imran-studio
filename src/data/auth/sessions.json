@@ -1,0 +1,502 @@
+[
+  {
+    "id": "sess_1797574451299_78ptrwhz",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$9gs1BIlP2.AM4uVhGCHQ/uqk.NSx7rw7u6pNHSu2RKCeYjfYyk72S",
+    "expiresAt": "2026-12-18T14:14:11.299Z",
+    "createdAt": "2026-12-18T06:14:11.299Z",
+    "ip": "127.0.0.1",
+    "userAgent": "test-agent",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797662807702_vwrvww2z",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$EubcmMqva4cZ9h.oajRqdu47DGp0Er7oy4uW.W..VJc0.SampU.ta",
+    "expiresAt": "2026-12-19T14:46:47.702Z",
+    "createdAt": "2026-12-19T06:46:47.702Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797662810870_fjto6365",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$e2qdnrBOYtSdNs3CeFgawOFU0THx.kfQZV6mPZtRwtrFrAvkXkh4e",
+    "expiresAt": "2026-12-19T14:46:50.870Z",
+    "createdAt": "2026-12-19T06:46:50.870Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828011808_rfoems8o",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$jNWSzbksl64DOTHkC5YwseFdIENCUOq8VubHx7VMs8VbTYBMTODmC",
+    "expiresAt": "2026-12-21T12:40:11.808Z",
+    "createdAt": "2026-12-21T04:40:11.808Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828438418_bgpq10un",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$rnJWkC16l3ZTEkaSHD1oUunY3SHsUCFiFSzk/R7eK40vLu3kK9nRa",
+    "expiresAt": "2026-12-21T12:47:18.418Z",
+    "createdAt": "2026-12-21T04:47:18.418Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828476918_n90jhvsj",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$5xh4hfH58OFSNJDRCAmIXuxv18./BSPv5zS3PV9PMoDvOUeOBCPFe",
+    "expiresAt": "2026-12-21T12:47:56.918Z",
+    "createdAt": "2026-12-21T04:47:56.918Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828506983_yyguamfg",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$2QzeR0XTDGi06oGyiTTbLeE68In9oN0pYFdpIG7BjmzTcZU0lmyGi",
+    "expiresAt": "2026-12-21T12:48:26.983Z",
+    "createdAt": "2026-12-21T04:48:26.983Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828543421_tdn9tdoi",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$w.eD1AoOpB7dXEdRNmeyeu.URRPt1E/OGbTg3cuw3.N19gwYyYkkG",
+    "expiresAt": "2026-12-21T12:49:03.421Z",
+    "createdAt": "2026-12-21T04:49:03.421Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828691861_ztaowuo6",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$V/a65iV.u0gi6t4Aj/lPwe6Yp89sYWFgiFmfjulChSeFfuieCTfRC",
+    "expiresAt": "2026-12-21T12:51:31.861Z",
+    "createdAt": "2026-12-21T04:51:31.861Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828738452_3h48bmv5",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$JkugPVb.yfOBI.4r0tfqJObgqp15fuFiEFAE4u4ALCh59vCuPEM2W",
+    "expiresAt": "2026-12-21T12:52:18.452Z",
+    "createdAt": "2026-12-21T04:52:18.452Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828755837_b06ekcml",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$FuWRHbFiJAFmNlONzg5W3uYrZukSgJJZJLa3dXhZqQx.VIem2HTo.",
+    "expiresAt": "2026-12-21T12:52:35.837Z",
+    "createdAt": "2026-12-21T04:52:35.837Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828788814_nyzr6lhw",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$tbIIa3boftJMrodbkkgRH.j9FbG2YpgYiVw4b0luDxTYCWC9df2k2",
+    "expiresAt": "2026-12-21T12:53:08.813Z",
+    "createdAt": "2026-12-21T04:53:08.813Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828916708_mw74hhxb",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$VRU9jcSKxMP2WM6Em64RHOMqeyS9IqsEjz7brI/a/Pvfwgdz31Pcm",
+    "expiresAt": "2026-12-21T12:55:16.708Z",
+    "createdAt": "2026-12-21T04:55:16.708Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828959830_rt3ot739",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$eNTaLX0CNG2TL3HuEyyg2e4JaOfABmHVbgjOjOG4KuVWB2vFaLMTy",
+    "expiresAt": "2026-12-21T12:55:59.830Z",
+    "createdAt": "2026-12-21T04:55:59.830Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797828997448_gi82jl61",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$VSK8UrzoP.U7Old.w60oROwMmQEnMcIwOf9eT4wzCzj1q2n5GWapG",
+    "expiresAt": "2026-12-21T12:56:37.448Z",
+    "createdAt": "2026-12-21T04:56:37.448Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797829054046_8ino0ua5",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$9qT/I5PVRXbFJt86ZVMtCOuOF5z1au95KvhQDzpJAbsGnVdSD3v3q",
+    "expiresAt": "2026-12-21T12:57:34.046Z",
+    "createdAt": "2026-12-21T04:57:34.046Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797829408536_5us9xxc6",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$rzHmYgFxr9AifSiA32foXO/hXL6cMEBDrgnZ43Lr9SxwPdFAV8dTO",
+    "expiresAt": "2026-12-21T13:03:28.536Z",
+    "createdAt": "2026-12-21T05:03:28.536Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797831540044_pqm48140",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$CIHBEI/r.AwaDKjs49XgCe8zla5zrfYmZD4W0m.Vy8xnij67hnc8e",
+    "expiresAt": "2026-12-21T13:39:00.044Z",
+    "createdAt": "2026-12-21T05:39:00.044Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797831729033_3e3ntljb",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$KEyOrKNAQEvvjvsUvxL7.O2YlpBF.rJ5fDbwvkR5LHrG3ZFC1TSQO",
+    "expiresAt": "2026-12-21T13:42:09.033Z",
+    "createdAt": "2026-12-21T05:42:09.033Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797831814221_pfwub9dc",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$UBwBgdWUZ7K5g6jRPnJ/wOePcq0.EV3dNHqjeYdS1b/ZKIuljMgFG",
+    "expiresAt": "2026-12-21T13:43:34.221Z",
+    "createdAt": "2026-12-21T05:43:34.221Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797831840806_s4qpeb52",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$ElwgDFURRTm9V3D8mB6Tbu0TxzjYMH73bBPhLutoxQhmNwsRPMVpK",
+    "expiresAt": "2026-12-21T13:44:00.806Z",
+    "createdAt": "2026-12-21T05:44:00.806Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797832006785_mjsy5cow",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$JRxg97NHcF1BsJY6g3cUTetgngTYQcKo/MBwTlHMw3kbJDj3U3BAy",
+    "expiresAt": "2026-12-21T13:46:46.785Z",
+    "createdAt": "2026-12-21T05:46:46.785Z",
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797832908700_aorcl2wc",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$u4psVMuY2GVpzKPjbF9M3ObB0rLfde.I/D58e1MNpivMW5mdXb0Du",
+    "expiresAt": "2026-12-21T14:01:48.700Z",
+    "createdAt": "2026-12-21T06:01:48.700Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797832911953_1zxp6vba",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$ko.rEgFBEFt/e5bwUJAqN.cp8P/SKof7DQrcxmCsVAs/PBdKULDZu",
+    "expiresAt": "2026-12-21T14:01:51.953Z",
+    "createdAt": "2026-12-21T06:01:51.953Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797832913789_iezahk2s",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$bAlzfFiLwsCsmxFt12eB0.BLTZXj5Ecytyl8NIqRsCs08QI.vbuCa",
+    "expiresAt": "2026-12-21T14:01:53.788Z",
+    "createdAt": "2026-12-21T06:01:53.788Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797832914409_pwx3xusz",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$L0w11CshZ0.fNq6lc/BQaOH4R3jQPsfRjxFUrMRPUs2M0Ty/XF/Ca",
+    "expiresAt": "2026-12-21T14:01:54.409Z",
+    "createdAt": "2026-12-21T06:01:54.409Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1797832914864_vfenbttx",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$aC5ZcdPYCzHDcy952dCS5uNhKBjLVHTXWf.A5OlF4tSfVE0l.QfHy",
+    "expiresAt": "2026-12-21T14:01:54.864Z",
+    "createdAt": "2026-12-21T06:01:54.864Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798534184209_qwjvupb9",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$Btt6FmPyAOx3SYwVQeFbueYZ4YbGglWGXujG0NbJqOVu/05Tux4XW",
+    "expiresAt": "2026-12-29T16:49:44.209Z",
+    "createdAt": "2026-12-29T08:49:44.209Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798536500527_4fghcs0y",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$PqmzUirxrymTeKc/PND3muWBeQICHcbmUQTEyRUD//24LPfduSFiG",
+    "expiresAt": "2026-12-29T17:28:20.527Z",
+    "createdAt": "2026-12-29T09:28:20.527Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798536529669_eyo1jndr",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$XcWx5DyELt9UI59A.AAV1.5u2XeCDLAHX9Fs33Lw/mVSCehZSKfYG",
+    "expiresAt": "2026-12-29T17:28:49.669Z",
+    "createdAt": "2026-12-29T09:28:49.669Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798536651152_gsd39v3j",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$ZgrtddxadNlSbsSlM4w7ueucJXLm7wt0X.7fNKKbrAYUfkB5NeguK",
+    "expiresAt": "2026-12-29T17:30:51.152Z",
+    "createdAt": "2026-12-29T09:30:51.152Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798536678960_cim85eg6",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$6cVQgN.ynvnwjvPvd0WMYeG7naOFmCkAZeA.QNZvMCnrXyY47rCXi",
+    "expiresAt": "2026-12-29T17:31:18.960Z",
+    "createdAt": "2026-12-29T09:31:18.960Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798536772716_uz362dor",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$.4PD.eOy9efWYrhLmjum6uWSKJZIKT4IyiDcujmWLaWUZ8Pb1adXG",
+    "expiresAt": "2026-12-29T17:32:52.716Z",
+    "createdAt": "2026-12-29T09:32:52.716Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539096791_godrame7",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$angO2Ws/wYnfqD7gJxZ4j.Y9mAKBZ6ZmNIdXe9Q40lFmyY.0sMWsy",
+    "expiresAt": "2026-12-29T18:11:36.791Z",
+    "createdAt": "2026-12-29T10:11:36.791Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539127374_qr36z2wk",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$4ALCwqDJV77/5EUaCNTsd.3C7MBdDoTsD6TjB9Y3C0wf0Uq/Bdgui",
+    "expiresAt": "2026-12-29T18:12:07.374Z",
+    "createdAt": "2026-12-29T10:12:07.374Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539192722_5b3ljgli",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$jhdkiDdyRNYWvLT8wYhenutPMvabtdDrkI97nu1O1Ik9pIrA1TfgC",
+    "expiresAt": "2026-12-29T18:13:12.722Z",
+    "createdAt": "2026-12-29T10:13:12.722Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539214611_d2gunxm5",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$BrEcdZRWz4TwsIdQwmuU5uXqJbqVDSDqdDJjMEVLqf2RWKkJ3lXyy",
+    "expiresAt": "2026-12-29T18:13:34.611Z",
+    "createdAt": "2026-12-29T10:13:34.611Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539221190_yjf095rx",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$GQZe8jt4bafW3UBAjaHZme8dQ7q38DD8IuQMe88T0MzQ/ondsukWG",
+    "expiresAt": "2026-12-29T18:13:41.190Z",
+    "createdAt": "2026-12-29T10:13:41.190Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539322832_cs2ry6h3",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$ft.4GqKW.XZhMknioN3Tc.PDtEYJm6D5i6MX2elwfmheB3Mfs/MMq",
+    "expiresAt": "2026-12-29T18:15:22.832Z",
+    "createdAt": "2026-12-29T10:15:22.832Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539328966_jjv2qe5k",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$d6uDf01W3IiPgxluVzDcDeX05HB1u4l7eUMVV781ArKTOeOrvvU6a",
+    "expiresAt": "2026-12-29T18:15:28.966Z",
+    "createdAt": "2026-12-29T10:15:28.966Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539385489_r7i7ldl4",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$UAJ21dHwIQyWq1bODo.aNetxmRNzK6O8Xlp7z9tzNFS4zxTYKz4aW",
+    "expiresAt": "2026-12-29T18:16:25.489Z",
+    "createdAt": "2026-12-29T10:16:25.489Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539481992_50sniint",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$RVuZf9rLNMVD.C72aiG7Quw17uy.apNJuKhxq9MofKVSVbEKuyHsC",
+    "expiresAt": "2026-12-29T18:18:01.992Z",
+    "createdAt": "2026-12-29T10:18:01.992Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798539656063_jl4tuqrz",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$DmtrnTzs60wlftdK2SKb4O/KP33py7KvUC4DbMydcilmgXgwd6BLu",
+    "expiresAt": "2026-12-29T18:20:56.063Z",
+    "createdAt": "2026-12-29T10:20:56.063Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798542124077_p4o0lvja",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$iec2B7Q1jz6NvJ2a8LhF.eiNmeWk7Jjm8uYUSWqaC39vypH/offD2",
+    "expiresAt": "2026-12-29T19:02:04.077Z",
+    "createdAt": "2026-12-29T11:02:04.077Z",
+    "ip": "::1",
+    "isRevoked": true
+  },
+  {
+    "id": "sess_1798542125083_zuix07au",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$HXcY/Ug2lp5lt53xX37K9umFkkXuFOmRhFBgqsKFCpbGfRIP8//Am",
+    "expiresAt": "2026-12-29T19:02:05.083Z",
+    "createdAt": "2026-12-29T11:02:05.083Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798542418767_v859s5ih",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$GDQqx8gqV1lC3pYWuwlJRetUdVfecF4/1OgwZcxuePuIEZJ7Wyek2",
+    "expiresAt": "2026-12-29T19:06:58.767Z",
+    "createdAt": "2026-12-29T11:06:58.767Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798542662333_sq8jvb7e",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$mxMkd31WN2g55x/osnHHzeicOrFCEA6R2JRaCtP/8iqJD9s4I5iLe",
+    "expiresAt": "2026-12-29T19:11:02.333Z",
+    "createdAt": "2026-12-29T11:11:02.333Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798550130557_3g0paw3w",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$nXBPdtLek4fFHmO2ttILq.rlg0CZs6wqS/xNUuXT02QwXRtxUwVD2",
+    "expiresAt": "2026-12-29T21:15:30.557Z",
+    "createdAt": "2026-12-29T13:15:30.557Z",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798551274743_ak4fxfqp",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$rbwt3tdNQ8OEwRbut3./SO/mGtkHA0guxqBYZoS8Evg6vRXt7l0KS",
+    "expiresAt": "2026-12-29T21:34:34.743Z",
+    "createdAt": "2026-12-29T13:34:34.743Z",
+    "ip": "::1",
+    "isRevoked": true
+  },
+  {
+    "id": "sess_1798551277368_d47qlygr",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$Wm8WYkdkhwTYFRp8/yeksOCRBFg7ZrjIEhuT3EGdi2VbwHkT9w6Jm",
+    "expiresAt": "2026-12-29T21:34:37.368Z",
+    "createdAt": "2026-12-29T13:34:37.368Z",
+    "ip": "::1",
+    "isRevoked": false
+  },
+  {
+    "id": "sess_1798551395263_aackse74",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$lW1NZ1tp2VeYXB5lNZ7q1e/veBF4fTIWlYuBc4CurCG7xr0y0B0ly",
+    "expiresAt": "2026-12-29T21:36:35.263Z",
+    "createdAt": "2026-12-29T13:36:35.263Z",
+    "ip": "::1",
+    "isRevoked": true
+  },
+  {
+    "id": "sess_1798551398180_8ez9ckv4",
+    "userId": "user_admin_default",
+    "tokenHash": "$2b$10$ShRw8gMqetTX3jQ..0/nBusWCRMIezibpxmHdAdwmCbhLVDO/LMqe",
+    "expiresAt": "2026-12-29T21:36:38.180Z",
+    "createdAt": "2026-12-29T13:36:38.180Z",
+    "ip": "::1",
+    "isRevoked": false
+  }
+]

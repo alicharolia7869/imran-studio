@@ -1,0 +1,36 @@
+[
+  {
+    "id": "user_guard_staff",
+    "email": "guard-staff@imran.test",
+    "passwordHash": "x",
+    "fullName": "Guard User",
+    "roleId": "staff",
+    "isActive": false,
+    "createdAt": "2026-12-14T09:16:06.162Z",
+    "updatedAt": "2026-12-14T09:16:06.162Z",
+    "failedLoginAttempts": 0
+  },
+  {
+    "id": "user_guard_admin",
+    "email": "guard-admin@imran.test",
+    "passwordHash": "x",
+    "fullName": "Guard User",
+    "roleId": "admin",
+    "isActive": false,
+    "createdAt": "2026-12-14T09:16:06.167Z",
+    "updatedAt": "2026-12-14T09:16:06.167Z",
+    "failedLoginAttempts": 0
+  },
+  {
+    "id": "user_admin_default",
+    "email": "admin@imranstudio.example.com",
+    "passwordHash": "$2b$10$FeegEQCaHljyYqeE.QJQ8uX8eJ3MtjXmlafhkT6o8R1jT4nr26iEq",
+    "fullName": "Studio Administrator",
+    "roleId": "admin",
+    "isActive": true,
+    "createdAt": "2026-12-18T06:14:11.039Z",
+    "updatedAt": "2026-12-18T06:14:11.039Z",
+    "failedLoginAttempts": 0,
+    "lastLoginAt": "2026-12-29T13:36:38.120Z"
+  }
+]

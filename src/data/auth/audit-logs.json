@@ -1,0 +1,786 @@
+[
+  {
+    "id": "audit_1797574434992_mwzln9ir",
+    "action": "auth.login_failed",
+    "entityType": "auth",
+    "entityId": "admin@imranstudio.example.com",
+    "metadata": {
+      "reason": "Invalid email or password",
+      "ip": "127.0.0.1"
+    },
+    "ip": "127.0.0.1",
+    "userAgent": "test-agent",
+    "createdAt": "2026-12-18T06:13:54.992Z"
+  },
+  {
+    "id": "audit_1797662745311_oy80q47d",
+    "action": "auth.login_failed",
+    "entityType": "auth",
+    "entityId": "admin@medcore.dev",
+    "metadata": {
+      "reason": "Invalid email or password",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-19T06:45:45.311Z"
+  },
+  {
+    "id": "audit_1797662807780_rukfljh4",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797662807702_vwrvww2z",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-19T06:46:47.780Z"
+  },
+  {
+    "id": "audit_1797662810934_g9yv3iw4",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797662810870_fjto6365",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-19T06:46:50.934Z"
+  },
+  {
+    "id": "audit_1797828011878_bdv13qqb",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828011808_rfoems8o",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-21T04:40:11.878Z"
+  },
+  {
+    "id": "audit_1797828438489_a44dav1b",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828438418_bgpq10un",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-21T04:47:18.489Z"
+  },
+  {
+    "id": "audit_1797828476973_kyyrrmxs",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828476918_n90jhvsj",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-21T04:47:56.973Z"
+  },
+  {
+    "id": "audit_1797828507046_7sqe0y6e",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828506983_yyguamfg",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-21T04:48:27.046Z"
+  },
+  {
+    "id": "audit_1797828543487_my5mo46r",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828543421_tdn9tdoi",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-21T04:49:03.487Z"
+  },
+  {
+    "id": "audit_1797828691921_skff785o",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828691861_ztaowuo6",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-21T04:51:31.921Z"
+  },
+  {
+    "id": "audit_1797828738518_3te4sci8",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828738452_3h48bmv5",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:52:18.518Z"
+  },
+  {
+    "id": "audit_1797828755892_hxw6yedt",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828755837_b06ekcml",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:52:35.892Z"
+  },
+  {
+    "id": "audit_1797828788874_9zbyk73i",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828788814_nyzr6lhw",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:53:08.874Z"
+  },
+  {
+    "id": "audit_1797828916775_8i3oh2gu",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828916708_mw74hhxb",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:55:16.775Z"
+  },
+  {
+    "id": "audit_1797828959891_lzy43aus",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828959830_rt3ot739",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:55:59.891Z"
+  },
+  {
+    "id": "audit_1797828997524_ld0ues5j",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797828997448_gi82jl61",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:56:37.524Z"
+  },
+  {
+    "id": "audit_1797829054116_8ljml6mz",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797829054046_8ino0ua5",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T04:57:34.116Z"
+  },
+  {
+    "id": "audit_1797829408602_ljtkcmhe",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797829408536_5us9xxc6",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T05:03:28.602Z"
+  },
+  {
+    "id": "audit_1797831540110_t3k3ciou",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797831540044_pqm48140",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T05:39:00.110Z"
+  },
+  {
+    "id": "audit_1797831729104_o8kzxsk2",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797831729033_3e3ntljb",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T05:42:09.104Z"
+  },
+  {
+    "id": "audit_1797831814276_b8k8o5p6",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797831814221_pfwub9dc",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T05:43:34.276Z"
+  },
+  {
+    "id": "audit_1797831840868_fknyrdnc",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797831840806_s4qpeb52",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T05:44:00.868Z"
+  },
+  {
+    "id": "audit_1797832006854_t12sqh3i",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797832006785_mjsy5cow",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "curl/8.23.0",
+    "createdAt": "2026-12-21T05:46:46.854Z"
+  },
+  {
+    "id": "audit_1797832908781_fve3906y",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797832908700_aorcl2wc",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-21T06:01:48.781Z"
+  },
+  {
+    "id": "audit_1797832912025_hvst28vj",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797832911953_1zxp6vba",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-21T06:01:52.025Z"
+  },
+  {
+    "id": "audit_1797832913869_evk75s1i",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797832913789_iezahk2s",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-21T06:01:53.869Z"
+  },
+  {
+    "id": "audit_1797832914478_zx2i5igq",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797832914409_pwx3xusz",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-21T06:01:54.478Z"
+  },
+  {
+    "id": "audit_1797832914931_xvsyzih0",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1797832914864_vfenbttx",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-21T06:01:54.931Z"
+  },
+  {
+    "id": "audit_1798534184278_fw0fakea",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798534184209_qwjvupb9",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-29T08:49:44.278Z"
+  },
+  {
+    "id": "audit_1798536475788_xof2hv4s",
+    "action": "auth.login_failed",
+    "entityType": "auth",
+    "entityId": "admin@imranstudio.example.com",
+    "metadata": {
+      "reason": "Invalid email or password",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-29T09:27:55.788Z"
+  },
+  {
+    "id": "audit_1798536500596_q2x8b31w",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798536500527_4fghcs0y",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-29T09:28:20.596Z"
+  },
+  {
+    "id": "audit_1798536529772_ccz24upu",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798536529669_eyo1jndr",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.10248",
+    "createdAt": "2026-12-29T09:28:49.772Z"
+  },
+  {
+    "id": "audit_1798536651236_griwnpc0",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798536651152_gsd39v3j",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T09:30:51.236Z"
+  },
+  {
+    "id": "audit_1798536679031_16qmax4k",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798536678960_cim85eg6",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T09:31:19.031Z"
+  },
+  {
+    "id": "audit_1798536772786_wmx4nt1y",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798536772716_uz362dor",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T09:32:52.786Z"
+  },
+  {
+    "id": "audit_1798539096868_s8psaex9",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539096791_godrame7",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:11:36.868Z"
+  },
+  {
+    "id": "audit_1798539127439_m8873ifu",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539127374_qr36z2wk",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:12:07.439Z"
+  },
+  {
+    "id": "audit_1798539192801_dgtknlwp",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539192722_5b3ljgli",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:13:12.801Z"
+  },
+  {
+    "id": "audit_1798539214681_fo9h8hzv",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539214611_d2gunxm5",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:13:34.681Z"
+  },
+  {
+    "id": "audit_1798539221273_kd7dytdf",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539221190_yjf095rx",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:13:41.273Z"
+  },
+  {
+    "id": "audit_1798539322904_neslbx7n",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539322832_cs2ry6h3",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:15:22.904Z"
+  },
+  {
+    "id": "audit_1798539329042_luiqymw9",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539328966_jjv2qe5k",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:15:29.042Z"
+  },
+  {
+    "id": "audit_1798539385561_xlnqvj9z",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539385489_r7i7ldl4",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:16:25.561Z"
+  },
+  {
+    "id": "audit_1798539482073_lbvvcjoh",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539481992_50sniint",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:18:02.073Z"
+  },
+  {
+    "id": "audit_1798539656147_f2d5upc2",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798539656063_jl4tuqrz",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T10:20:56.147Z"
+  },
+  {
+    "id": "audit_1798542124150_n2yqew10",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798542124077_p4o0lvja",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T11:02:04.150Z"
+  },
+  {
+    "id": "audit_1798542124251_lyf6w294",
+    "action": "auth.login_failed",
+    "entityType": "auth",
+    "entityId": "admin@imranstudio.example.com",
+    "metadata": {
+      "reason": "Invalid email or password",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T11:02:04.251Z"
+  },
+  {
+    "id": "audit_1798542124337_m9qx2fcl",
+    "action": "auth.login_failed",
+    "entityType": "auth",
+    "entityId": "nonexistent@example.com",
+    "metadata": {
+      "reason": "Invalid email or password",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T11:02:04.337Z"
+  },
+  {
+    "id": "audit_1798542124916_671n1s26",
+    "action": "auth.logout",
+    "entityType": "session",
+    "entityId": "sess_1798542124077_p4o0lvja",
+    "metadata": {},
+    "ip": "::1",
+    "createdAt": "2026-12-29T11:02:04.916Z"
+  },
+  {
+    "id": "audit_1798542125158_ipj9slkk",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798542125083_zuix07au",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T11:02:05.158Z"
+  },
+  {
+    "id": "audit_1798542418832_uvtr6sst",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798542418767_v859s5ih",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T11:06:58.832Z"
+  },
+  {
+    "id": "audit_1798542662394_k7i3xbz3",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798542662333_sq8jvb7e",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-29T11:11:02.394Z"
+  },
+  {
+    "id": "audit_1798550130620_5d3sh76i",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798550130557_3g0paw3w",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "createdAt": "2026-12-29T13:15:30.620Z"
+  },
+  {
+    "id": "audit_1798551274813_zkwr96kc",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798551274743_ak4fxfqp",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T13:34:34.813Z"
+  },
+  {
+    "id": "audit_1798551277188_z0861beo",
+    "action": "auth.logout",
+    "entityType": "session",
+    "entityId": "sess_1798551274743_ak4fxfqp",
+    "metadata": {},
+    "ip": "::1",
+    "createdAt": "2026-12-29T13:34:37.188Z"
+  },
+  {
+    "id": "audit_1798551277436_b1uv55kt",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798551277368_d47qlygr",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T13:34:37.436Z"
+  },
+  {
+    "id": "audit_1798551395339_o15r20cw",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798551395263_aackse74",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T13:36:35.339Z"
+  },
+  {
+    "id": "audit_1798551398033_i6b81jr3",
+    "action": "auth.logout",
+    "entityType": "session",
+    "entityId": "sess_1798551395263_aackse74",
+    "metadata": {},
+    "ip": "::1",
+    "createdAt": "2026-12-29T13:36:38.033Z"
+  },
+  {
+    "id": "audit_1798551398252_1gimi5fh",
+    "userId": "user_admin_default",
+    "action": "auth.login",
+    "entityType": "session",
+    "entityId": "sess_1798551398180_8ez9ckv4",
+    "metadata": {
+      "role": "admin",
+      "ip": "::1"
+    },
+    "ip": "::1",
+    "createdAt": "2026-12-29T13:36:38.252Z"
+  }
+]
